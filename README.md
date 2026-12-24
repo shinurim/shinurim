@@ -4,7 +4,7 @@
  
 <h1 align="center">Delulu til Trululu 🌸</h1>
 <p align="center">
-  Ai/LLM Engineer(RAG) · NLP/LLM Researcher · Deep Learning Enthusiast
+  AI/LLM Engineer(RAG) · NLP/LLM Researcher · Deep Learning Enthusiast
 </p>
  
 ---
